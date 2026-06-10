@@ -1,0 +1,6 @@
+STUD08A8BA5|Jesly|IT|9.5|java, C|Jesly@gmail.com|7859648506|jesly|NOT_PLACED
+STUC42781BE|Selina|EEE|9.0|Java, C|selina@gmail.com|6384252508|selina|PLACED
+STU13E09B63|Abi|CSE|8.7|java,C|abi@gmail.com|89287589534|abi12|NOT_PLACED
+STU05F00BBB|Jes|CSE|8.5|java,C|jes@gmail.com|89677564534|jes123|NOT_PLACED
+STU53F4CE52|J|CSE|8.0|java,C|jesus@gmail.com|89677589534|jes12|NOT_PLACED
+STU828F7B24|Sowmi|CSE|7.5|java,C|sowmi@gmail.com|89677589974|sowmi12|NOT_PLACED
